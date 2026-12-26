@@ -1,0 +1,24 @@
+{{ $b := .book }}
+{{ $desc := .desc | default 100 }}
+<article class="book-card">
+  <div class="book-card-top">
+    {{ partial "book-cover.html" (dict "book" $b "size" "sm") }}
+    <div class="book-card-info">
+      <div class="book-card-badges">
+        <a class="badge badge-cat" href="{{ printf "/category/%s/" $b.category_en | relURL }}">{{ $b.category }}</a>
+      </div>
+      <h3 class="book-card-title"><a href="{{ printf "/%s/" $b.slug | relURL }}">{{ $b.name }}</a></h3>
+      <p class="book-card-author">作者：{{ $b.author }}</p>
+      <div class="book-card-stats">
+        <span>{{ $b.words | lang.FormatNumber 0 }} 字</span>
+        <span>{{ $b.chapters }} 章</span>
+      </div>
+      <p class="book-card-intro">{{ $b.intro | truncate $desc }}</p>
+    </div>
+  </div>
+  <div class="book-card-actions">
+    <a class="btn btn-primary" href="{{ $b.first_chapter | relURL }}">开始阅读</a>
+    <a class="btn btn-outline" href="{{ printf "/%s/" $b.slug | relURL }}">查看目录</a>
+    <button class="btn btn-ghost shelf-btn" type="button" data-slug="{{ $b.slug }}" data-name="{{ $b.name }}">+ 加入书架</button>
+  </div>
+</article>

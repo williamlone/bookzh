@@ -1,0 +1,18 @@
+{{ define "title" }}分类 - {{ site.Params.siteName }}{{ end }}
+{{ define "main" }}
+{{ $books := hugo.Data.books }}
+<div class="container page-wrap">
+  <nav class="breadcrumb"><a href="{{ "/" | relURL }}">首页</a><span>/</span><span class="current">分类</span></nav>
+  <header class="page-header"><h1>作品分类</h1><p>按题材浏览中外经典长篇小说</p></header>
+  <div class="essay-grid">
+    {{ range $c := hugo.Data.categories }}
+      {{ $catBooks := where $books "category_en" $c.en }}
+      <a class="essay-card" href="{{ printf "/category/%s/" $c.en | relURL }}">
+        <h3>{{ $c.zh }}</h3>
+        <p>{{ len $catBooks }} 部作品</p>
+        <span class="essay-more">查看作品 &gt;</span>
+      </a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

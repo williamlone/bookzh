@@ -1,0 +1,13 @@
+{{ define "title" }}{{ $cat := index (where hugo.Data.categories "en" .Params.cat_en) 0 }}{{ $cat.zh }} - {{ site.Params.siteName }}{{ end }}
+{{ define "main" }}
+{{ $en := .Params.cat_en }}
+{{ $cat := index (where hugo.Data.categories "en" $en) 0 }}
+{{ $books := where hugo.Data.books "category_en" $en }}
+<div class="container page-wrap">
+  <nav class="breadcrumb"><a href="{{ "/" | relURL }}">首页</a><span>/</span><a href="{{ "/category/" | relURL }}">分类</a><span>/</span><span class="current">{{ $cat.zh }}</span></nav>
+  <header class="page-header"><h1>{{ $cat.zh }}</h1><p>共 {{ len $books }} 部作品</p></header>
+  <div class="book-grid">
+    {{ range $books }}{{ partial "book-card.html" (dict "book" . "desc" 100) }}{{ end }}
+  </div>
+</div>
+{{ end }}

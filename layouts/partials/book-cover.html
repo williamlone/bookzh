@@ -1,0 +1,7 @@
+{{ $b := .book }}
+{{ $size := .size | default "md" }}
+<a class="book-cover cover-{{ $size }}" href="{{ printf "/%s/" $b.slug | relURL }}" style="--c1:{{ $b.cover_from }};--c2:{{ $b.cover_to }}" aria-label="{{ $b.name }}">
+  <span class="cover-spine"></span>
+  <span class="cover-title">{{ $b.name }}</span>
+  <span class="cover-author">{{ $b.author }}</span>
+</a>

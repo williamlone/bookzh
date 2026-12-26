@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{ $books := hugo.Data.books }}
+{{ $categories := hugo.Data.categories }}
+{{ $featured := index $books (mod (div now.Unix 86400) (len $books)) }}
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-featured">
+      <div class="hero-label">经典推荐</div>
+      <div class="hero-book">
+        {{ partial "book-cover.html" (dict "book" $featured "size" "lg") }}
+        <div class="hero-book-info">
+          <h1>{{ $featured.name }}</h1>
+          <p class="hero-author">{{ $featured.author }}</p>
+          <p class="hero-intro">{{ $featured.intro | truncate 160 }}</p>
+          <div class="hero-meta">
+            <a href="{{ printf "/category/%s/" $featured.category_en | relURL }}">{{ $featured.category }}</a>
+            <span>{{ $featured.words | lang.FormatNumber 0 }} 字</span>
+            <span>{{ $featured.chapters }} 章</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="{{ $featured.first_chapter | relURL }}">开始阅读</a>
+            <a class="btn btn-outline btn-lg" href="{{ printf "/%s/" $featured.slug | relURL }}">章节目录</a>
+            <button class="btn btn-ghost btn-lg shelf-btn" type="button" data-slug="{{ $featured.slug }}" data-name="{{ $featured.name }}">+ 加入书架</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="hero-cats">
+      <h2>作品分类</h2>
+      <ul>
+        {{ range $c := $categories }}
+        <li>
+          <a href="{{ printf "/category/%s/" $c.en | relURL }}"><strong>{{ $c.zh }}</strong><span>{{ len (where $books "category_en" $c.en) }} 部</span></a>
+        </li>
+        {{ end }}
+      </ul>
+      <p class="hero-total">共收录 {{ len $books }} 部经典长篇小说</p>
+    </aside>
+  </div>
+</section>
+
+{{ range $c := $categories }}
+  {{ $catBooks := where $books "category_en" $c.en }}
+  <section class="section container" id="{{ $c.en }}">
+    <div class="section-head">
+      <h2>{{ $c.zh }}</h2>
+      <a class="more" href="{{ printf "/category/%s/" $c.en | relURL }}">查看全部 &gt;</a>
+    </div>
+    <div class="book-grid">
+      {{ range first 6 $catBooks }}{{ partial "book-card.html" (dict "book" . "desc" 80) }}{{ end }}
+    </div>
+  </section>
+{{ end }}
+<script type="application/json" id="books-data">{{ $books | jsonify }}</script>
+{{ end }}

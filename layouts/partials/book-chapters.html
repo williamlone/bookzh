@@ -1,0 +1,12 @@
+{{/* 返回按序号升序排列的章节，并去掉标题中重复的书名前缀：. = dict "pages" Pages "name" 书名 */}}
+{{ $pages := .pages }}
+{{ $name := .name | default "" }}
+{{ $list := slice }}
+{{ range $pages }}
+  {{ $t := .Title }}
+  {{ if and $name (hasPrefix $t $name) }}
+    {{ $t = strings.TrimSpace (strings.TrimPrefix $name $t) }}
+  {{ end }}
+  {{ $list = $list | append (dict "num" (int .Params.slug) "title" $t "url" .RelPermalink) }}
+{{ end }}
+{{ return (sort $list "num") }}

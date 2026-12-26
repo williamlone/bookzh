@@ -1,0 +1,59 @@
+{{ define "title" }}{{ $b := partial "book-get.html" .Section }}{{ $b.name }} - {{ site.Params.siteName }}{{ end }}
+{{ define "main" }}
+{{ $slug := .Section }}
+{{ $b := partial "book-get.html" $slug }}
+{{ $chs := partial "book-chapters.html" (dict "pages" .Pages "name" $b.name) }}
+{{ $others := slice }}
+{{ range hugo.Data.books }}{{ if and (ne .slug $slug) (eq .category_en $b.category_en) }}{{ $others = $others | append . }}{{ end }}{{ end }}
+
+<div class="container page-wrap">
+  <nav class="breadcrumb" aria-label="面包屑">
+    <a href="{{ "/" | relURL }}">首页</a><span>/</span>
+    <a href="{{ printf "/category/%s/" $b.category_en | relURL }}">{{ $b.category }}</a><span>/</span>
+    <span class="current">{{ $b.name }}</span>
+  </nav>
+
+  <section class="book-detail">
+    {{ partial "book-cover.html" (dict "book" $b "size" "lg") }}
+    <div class="book-detail-info">
+      <div class="book-detail-badges">
+        <a class="badge badge-cat" href="{{ printf "/category/%s/" $b.category_en | relURL }}">{{ $b.category }}</a>
+      </div>
+      <h1>{{ $b.name }}</h1>
+      <p class="detail-author">作者：<strong>{{ $b.author }}</strong></p>
+      <div class="detail-stats">
+        <div><strong>{{ $b.words | lang.FormatNumber 0 }}</strong><span>总字数</span></div>
+        <div><strong>{{ len $chs }}</strong><span>章节数</span></div>
+      </div>
+      <div class="detail-intro"><h3>作品简介</h3><p>{{ $b.intro }}</p></div>
+      <div class="detail-actions">
+        <a class="btn btn-primary btn-lg" href="{{ $b.first_chapter | relURL }}">开始阅读</a>
+        <button class="btn btn-outline btn-lg shelf-btn" type="button" data-slug="{{ $b.slug }}" data-name="{{ $b.name }}">+ 加入书架</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog">
+    <div class="catalog-head">
+      <h2>作品目录 <span>{{ len $chs }} 章</span></h2>
+    </div>
+    <div class="catalog-grid">
+      {{ range $i, $c := $chs }}
+      <a class="catalog-item" href="{{ $c.url | relURL }}">
+        <span class="catalog-no">{{ add $i 1 }}</span>
+        <span class="catalog-title">{{ $c.title }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ if $others }}
+  <section class="section">
+    <div class="section-head"><h2>同类作品</h2></div>
+    <div class="book-grid">
+      {{ range first 4 $others }}{{ partial "book-card.html" (dict "book" . "desc" 70) }}{{ end }}
+    </div>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

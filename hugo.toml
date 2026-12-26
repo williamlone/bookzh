@@ -1,0 +1,23 @@
+baseURL = 'https://bookzh.com/'
+locale = 'zh-CN'
+title = '经典小说网'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term', 'RSS']
+
+[params]
+  siteName = '经典小说网'
+  subtitle = '品读中外经典短篇中篇长篇小说'
+  description = '经典小说网，收录中外经典短篇中篇长篇小说，提供在线阅读、章节目录与分类浏览。'
+
+[module]
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+  [[module.mounts]]
+    source = 'pages'
+    target = 'content'
+
+[outputs]
+  home = ['HTML']
+  section = ['HTML']
+  page = ['HTML']

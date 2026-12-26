@@ -1,0 +1,5 @@
+{{/* 根据 book.slug 返回书籍元数据字典：. = slug */}}
+{{ $matches := where hugo.Data.books "slug" . }}
+{{ $result := dict }}
+{{ if $matches }}{{ $result = index $matches 0 }}{{ end }}
+{{ return $result }}

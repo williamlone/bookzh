@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="container page-wrap">
+  <nav class="breadcrumb"><a href="{{ "/" | relURL }}">首页</a><span>/</span><span class="current">我的书架</span></nav>
+  <header class="page-header"><h1>我的书架</h1><p>收藏喜欢的书，随时继续阅读（保存在本机浏览器）</p></header>
+  <section class="section">
+    <div class="section-head"><h2>已收藏</h2></div>
+    <div class="book-grid" id="shelf-books"></div>
+    <p class="empty-tip" id="shelf-empty" hidden>书架还是空的，先去 <a href="{{ "/" | relURL }}">首页</a> 挑一本吧。</p>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>阅读记录</h2><button class="btn btn-ghost btn-sm" type="button" id="clear-history">清空记录</button></div>
+    <div class="history-list" id="read-history"></div>
+    <p class="empty-tip" id="history-empty" hidden>还没有阅读记录。</p>
+  </section>
+</div>
+<script type="application/json" id="books-data">{{ hugo.Data.books | jsonify }}</script>
+{{ end }}

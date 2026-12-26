@@ -1,0 +1,54 @@
+{{ define "main" }}
+{{ $slug := .Section }}
+{{ $b := partial "book-get.html" $slug }}
+{{ $sec := site.GetPage (printf "/%s" $slug) }}
+{{ $chs := partial "book-chapters.html" (dict "pages" ($sec.Pages | default .Pages) "name" $b.name) }}
+{{ $curNum := int .Params.slug }}
+{{ $idx := 0 }}
+{{ $prev := dict }}
+{{ $next := dict }}
+{{ range $i, $c := $chs }}
+  {{ if eq $c.num $curNum }}
+    {{ $idx = $i }}
+    {{ if gt $i 0 }}{{ $prev = index $chs (sub $i 1) }}{{ end }}
+    {{ if lt $i (sub (len $chs) 1) }}{{ $next = index $chs (add $i 1) }}{{ end }}
+  {{ end }}
+{{ end }}
+
+<div class="container reader-layout">
+  <article class="reader" id="reader" data-book-slug="{{ $b.slug }}" data-book-name="{{ $b.name }}" data-chapter-url="{{ .RelPermalink }}" data-chapter-title="{{ .Title }}">
+    <div class="reader-topbar">
+      <a class="reader-home" href="{{ printf "/%s/" $slug | relURL }}">← 返回目录</a>
+      <div class="reader-crumb"><a href="{{ printf "/%s/" $slug | relURL }}">{{ $b.name }}</a></div>
+      <a class="reader-cat" href="{{ printf "/category/%s/" $b.category_en | relURL }}">{{ $b.category }}</a>
+    </div>
+
+    <header class="chapter-head">
+      <p class="chapter-book"><a href="{{ printf "/%s/" $slug | relURL }}">{{ $b.name }}</a> · {{ $b.author }}</p>
+      <h1>{{ .Title }}</h1>
+      <p class="chapter-meta">第 {{ add $idx 1 }} / {{ len $chs }} 章</p>
+    </header>
+
+    <div class="chapter-content">{{ .Content }}</div>
+
+    <nav class="chapter-nav" aria-label="章节导航">
+      {{ if $prev }}
+      <a class="nav-btn" href="{{ $prev.url | relURL }}"><small>上一章</small><span>{{ $prev.title }}</span></a>
+      {{ else }}
+      <span class="nav-btn disabled"><small>上一章</small><span>已是第一章</span></span>
+      {{ end }}
+      <a class="nav-btn nav-center" href="{{ printf "/%s/" $slug | relURL }}"><small>目录</small><span>全部 {{ len $chs }} 章</span></a>
+      {{ if $next }}
+      <a class="nav-btn nav-next" href="{{ $next.url | relURL }}"><small>下一章</small><span>{{ $next.title }}</span></a>
+      {{ else }}
+      <span class="nav-btn nav-next disabled"><small>下一章</small><span>已是最后一章</span></span>
+      {{ end }}
+    </nav>
+
+    <div class="reader-shelf">
+      <button class="btn btn-outline shelf-btn" type="button" data-slug="{{ $b.slug }}" data-name="{{ $b.name }}">+ 加入书架</button>
+    </div>
+    <div class="scroll-next-hint" id="scroll-next-hint" hidden>正在进入下一章…</div>
+  </article>
+</div>
+{{ end }}
