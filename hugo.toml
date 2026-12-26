@@ -8,7 +8,7 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   siteName = '经典小说网'
   subtitle = '品读中外经典短篇中篇长篇小说'
   description = '经典小说网，收录中外经典短篇中篇长篇小说，提供在线阅读、章节目录与分类浏览。'
-  # 站长开关：true = 全站隐藏书籍封面（首页推荐、卡片、书籍详情页的封面都不显示）；false = 正常显示封面
+  # 开关：true = 全站隐藏书籍封面（首页推荐、卡片、书籍详情页的封面都不显示）；false = 正常显示封面
   hideCovers = false
 
 [module]

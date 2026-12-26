@@ -6,9 +6,9 @@
     python scripts/generate_books_json.py --dry-run  # 只检查并打印变更摘要，不写文件
 
 数据来源：
-- 书名、分类：第 1 章 front matter 的 tags[0]、categories[0]
-- 作者、简介：第 1 章正文开头的「作者：xxx」行及其后的简介段落
-- 章节数、字数、首末章链接：所有章节文件的数量、去空白后字符总数与 slug
+- 书名、分类：「内容简介」页（0.md）front matter 的 tags[0]、categories[0]
+- 作者、简介：「内容简介」页（0.md）正文开头的「作者：xxx」行及其后的简介段落
+- 章节数、字数、首末章链接：除「内容简介」页（0.md）外所有章节文件的数量、去空白后字符总数与 slug，章节从 1.md 开始统计
 - 分类英文 key：data/categories.json 中 zh -> en 的映射
 - 封面渐变色：内容中不存在，已有书籍沿用旧 books.json 的值，新书按 slug 从色板中稳定选取
 """
@@ -74,12 +74,17 @@ def build_books(existing: dict[str, dict]) -> tuple[list[dict], list[str]]:
     warnings: list[str] = []
 
     for book_dir in sorted(p for p in CONTENT_DIR.iterdir() if p.is_dir()):
+        # 「内容简介」页：slug 为 "0"，用于提取书名/分类/作者/简介，不参与章节统计
+        intro_chapter = None
         chapters = []
         for path in sorted(book_dir.glob("*.md")):
             meta, body = parse_chapter(path)
             if meta["draft"]:
                 continue
-            chapters.append((path, meta, body))
+            if str(meta.get("slug", "")) == "0":
+                intro_chapter = (meta, body)
+            else:
+                chapters.append((path, meta, body))
         if not chapters:
             warnings.append(f"跳过空目录（无有效章节）: {book_dir.name}")
             continue
@@ -88,7 +93,12 @@ def build_books(existing: dict[str, dict]) -> tuple[list[dict], list[str]]:
             slug = str(item[1].get("slug", ""))
             return int(slug) if slug.isdigit() else 10**9
 
-        _, first_meta, first_body = min(chapters, key=chapter_no)
+        # 书名、分类、作者、简介均来自「内容简介」页；缺失时回退到第一章
+        if intro_chapter is not None:
+            first_meta, first_body = intro_chapter
+        else:
+            warnings.append(f"缺少「内容简介」页（0.md），使用第一章信息: {book_dir.name}")
+            _, first_meta, first_body = min(chapters, key=chapter_no)
         lines = [line.strip() for line in first_body.strip().splitlines() if line.strip()]
         author = ""
         if lines and (m := AUTHOR_RE.match(lines[0])):

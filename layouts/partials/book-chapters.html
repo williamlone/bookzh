@@ -3,10 +3,13 @@
 {{ $name := .name | default "" }}
 {{ $list := slice }}
 {{ range $pages }}
-  {{ $t := .Title }}
-  {{ if and $name (hasPrefix $t $name) }}
-    {{ $t = strings.TrimSpace (strings.TrimPrefix $name $t) }}
+  {{/* 跳过「内容简介」页（slug = "0"），不显示在目录中，也不计入章节数 */}}
+  {{ if ne (string .Params.slug) "0" }}
+    {{ $t := .Title }}
+    {{ if and $name (hasPrefix $t $name) }}
+      {{ $t = strings.TrimSpace (strings.TrimPrefix $name $t) }}
+    {{ end }}
+    {{ $list = $list | append (dict "num" (int .Params.slug) "title" $t "url" .RelPermalink) }}
   {{ end }}
-  {{ $list = $list | append (dict "num" (int .Params.slug) "title" $t "url" .RelPermalink) }}
 {{ end }}
 {{ return (sort $list "num") }}
