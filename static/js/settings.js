@@ -5,12 +5,10 @@
   var DEFAULT_THEME = 'day';
   var DEFAULT_LINE = '2.05';
   var DEFAULT_PAGE = 'chapter';
-  var DEFAULT_COVER = 'show';
   var MIN_SIZE = 15;
   var MAX_SIZE = 26;
   var THEMES = ['day', 'cream', 'green', 'night'];
   var PAGES = ['chapter', 'scroll'];
-  var COVERS = ['show', 'hide'];
 
   function getCookie(name) {
     var parts = document.cookie ? document.cookie.split(';') : [];
@@ -36,8 +34,6 @@
   if (['1.7', '2.05', '2.4'].indexOf(line) === -1) line = DEFAULT_LINE;
   var page = getCookie('jd_page');
   if (PAGES.indexOf(page) === -1) page = DEFAULT_PAGE;
-  var cover = getCookie('jd_cover');
-  if (COVERS.indexOf(cover) === -1) cover = DEFAULT_COVER;
 
   function apply() {
     document.documentElement.style.setProperty('--reader-size', size + 'px');
@@ -45,10 +41,6 @@
     document.body.classList.remove('theme-day', 'theme-cream', 'theme-green', 'theme-night');
     document.body.classList.add('theme-' + theme);
     document.body.classList.toggle('page-scroll', page === 'scroll');
-    document.body.classList.toggle('no-cover', cover === 'hide');
-    document.querySelectorAll('[data-set-cover]').forEach(function (b) {
-      b.classList.toggle('active', b.dataset.setCover === cover);
-    });
     var val = document.getElementById('font-size-value');
     if (val) val.textContent = size + 'px';
     document.querySelectorAll('[data-set-theme]').forEach(function (b) {
@@ -102,17 +94,10 @@
       apply();
       return;
     }
-    var coverBtn = e.target.closest('[data-set-cover]');
-    if (coverBtn) {
-      cover = coverBtn.dataset.setCover;
-      setCookie('jd_cover', cover);
-      apply();
-      return;
-    }
     if (e.target.closest('#settings-reset')) {
-      size = DEFAULT_SIZE; theme = DEFAULT_THEME; line = DEFAULT_LINE; page = DEFAULT_PAGE; cover = DEFAULT_COVER;
+      size = DEFAULT_SIZE; theme = DEFAULT_THEME; line = DEFAULT_LINE; page = DEFAULT_PAGE;
       setCookie('jd_font', size); setCookie('jd_theme', theme);
-      setCookie('jd_line', line); setCookie('jd_page', page); setCookie('jd_cover', cover);
+      setCookie('jd_line', line); setCookie('jd_page', page);
       apply();
     }
   });

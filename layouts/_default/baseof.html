@@ -6,7 +6,7 @@
   <title>{{ block "title" . }}{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ site.Params.siteName }}{{ end }}</title>
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>
-<body>
+<body{{ if site.Params.hideCovers }} class="no-cover"{{ end }}>
   {{ partial "header.html" . }}
   <main id="main">
     {{ block "main" . }}{{ end }}

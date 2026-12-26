@@ -134,8 +134,10 @@ img{max-width:100%}
 .detail-intro h3{margin:0 0 8px;font-size:16px}
 .detail-intro p{margin:0;color:#5c636e;line-height:1.9;font-size:14px}
 
-/* 隐藏封面模式：书籍详情页不显示封面，文字区铺满 */
-body.no-cover .book-detail > .book-cover{display:none}
+/* 隐藏封面模式（由 hugo.toml 的 params.hideCovers 控制）：全站不显示任何封面 */
+body.no-cover .book-cover{display:none}
+body.no-cover .hero-book,
+body.no-cover .book-card-top,
 body.no-cover .book-detail{gap:0}
 .detail-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
 
