@@ -1,7 +1,20 @@
 {{ define "main" }}
 {{ $books := hugo.Data.books }}
 {{ $categories := hugo.Data.categories }}
-{{ $featured := index $books (mod (div now.Unix 86400) (len $books)) }}
+{{ $featured := slice }}
+{{ with hugo.Data.featured }}
+  {{ range $slug := .books }}
+    {{ $match := where $books "slug" $slug }}
+    {{ if $match }}
+      {{ $featured = $match }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if not $featured }}
+  {{ $featured = first 1 $books }}
+{{ end }}
+{{ $featured := index $featured 0 }}
 
 <section class="hero">
   <div class="container hero-grid">
