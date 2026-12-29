@@ -142,6 +142,7 @@ def build_books(existing: dict[str, dict]) -> tuple[list[dict], list[str]]:
                 "category_en": category_en,
             }
         )
+    books.sort(key=lambda b: (-b["chapters"], b["slug"]))
     return books, warnings
 
 
