@@ -168,6 +168,20 @@
   "category_en": "classic"
  },
  {
+  "slug": "balzac",
+  "name": "巴尔扎克",
+  "author": "奥诺雷·德·巴尔扎克（法国）",
+  "category": "短篇小说",
+  "intro": "奥诺雷·德·巴尔扎克（1799—1850），法国现实主义小说巨匠。他早年经商失败，后潜心写作，以惊人的产量与宏大的构思构建《人间喜剧》，将九十余部小说串联为十九世纪法国社会的“风俗史”，涵盖贵族、资产阶级、外省与巴黎各阶层。代表作有《高老头》《欧也妮·葛朗台》《贝姨》《邦斯舅舅》《幻灭》。其人物塑造与细节描写功力深厚，被视为现代小说奠基人之一。",
+  "chapters": 52,
+  "words": 870634,
+  "first_chapter": "/balzac/1.htm",
+  "last_chapter": "/balzac/52.htm",
+  "cover_from": "#5c6b73",
+  "cover_to": "#9bb0b8",
+  "category_en": "story"
+ },
+ {
   "slug": "berlin-alexanderplatz",
   "name": "柏林亚历山大广场",
   "author": "艾弗烈·德布林（德国）",
@@ -238,6 +252,20 @@
   "category_en": "adventure"
  },
  {
+  "slug": "chekhov",
+  "name": "契诃夫",
+  "author": "安东·契诃夫（俄国）",
+  "category": "短篇小说",
+  "intro": "安东·契诃夫（1860—1904），俄国作家、剧作家，早年学医，后以行医与写作并行。他以精炼含蓄、不动声色的白描著称，与莫泊桑、欧·亨利并称世界三大短篇小说家，短篇名作有《变色龙》《套中人》《苦恼》《第六病室》《草原》。戏剧方面推行生活流与心理真实，代表作《海鸥》《万尼亚舅舅》《三姊妹》《樱桃园》，对二十世纪戏剧影响深远。",
+  "chapters": 42,
+  "words": 460071,
+  "first_chapter": "/chekhov/1.htm",
+  "last_chapter": "/chekhov/42.htm",
+  "cover_from": "#2f6f5e",
+  "cover_to": "#7db9a0",
+  "category_en": "story"
+ },
+ {
   "slug": "crime-and-punishment",
   "name": "罪与罚",
   "author": "陀思妥耶夫斯基（俄罗斯）",
@@ -264,6 +292,20 @@
   "cover_from": "#9a5b2c",
   "cover_to": "#dfa46a",
   "category_en": "romance"
+ },
+ {
+  "slug": "daudet",
+  "name": "都德",
+  "author": "阿尔封斯·都德（法国）",
+  "category": "短篇小说",
+  "intro": "阿尔封斯·都德（1840—1897），法国作家，生于普罗旺斯，早年家境困顿，曾赴巴黎谋生并投身文学。他的作品兼具幽默、温情与细腻的乡土气息，既写普罗旺斯风物，也写普法战争中的人情与尊严。代表作有短篇集《磨坊书简》《星期一的故事》（含《最后一课》《柏林之围》），长篇《小东西》《达拉斯贡的戴达伦》《萨福》，以平易清新的文字和含蓄的爱国情怀广受读者喜爱。",
+  "chapters": 48,
+  "words": 173031,
+  "first_chapter": "/daudet/1.htm",
+  "last_chapter": "/daudet/48.htm",
+  "cover_from": "#5b4b6b",
+  "cover_to": "#b39bc8",
+  "category_en": "story"
  },
  {
   "slug": "david-copperfield",
@@ -294,6 +336,20 @@
   "category_en": "classic"
  },
  {
+  "slug": "dickens",
+  "name": "狄更斯",
+  "author": "查尔斯·狄更斯（英国）",
+  "category": "短篇小说",
+  "intro": "查尔斯·狄更斯（1812—1870），英国维多利亚时代小说家，童年因家贫曾入鞋油作坊做工，后以记者与连载小说家身份成名。他兼具充沛的想象力、幽默感与社会批判锋芒，刻画了伦敦底层、孤儿、工厂与司法体系的众生相，并推动社会改良。代表作有《雾都孤儿》《大卫·科波菲尔》《艰难时世》《双城记》《远大前程》及《圣诞颂歌》，至今仍是英语世界最受欢迎的作家之一。",
+  "chapters": 18,
+  "words": 552501,
+  "first_chapter": "/dickens/1.htm",
+  "last_chapter": "/dickens/18.htm",
+  "cover_from": "#2f6f5e",
+  "cover_to": "#7db9a0",
+  "category_en": "story"
+ },
+ {
   "slug": "doctor-zhivago",
   "name": "日瓦戈医生",
   "author": "帕斯捷尔纳克（苏联）",
@@ -320,6 +376,20 @@
   "cover_from": "#8c3b3b",
   "cover_to": "#d98b73",
   "category_en": "classic"
+ },
+ {
+  "slug": "dostoevsky",
+  "name": "陀思妥耶夫斯基",
+  "author": "费奥多尔·陀思妥耶夫斯基（俄国）",
+  "category": "短篇小说",
+  "intro": "费奥多尔·陀思妥耶夫斯基（1821—1881），俄国作家，早年因参与彼得拉舍夫斯基小组被判流放西伯利亚苦役，这段经历深刻影响了他的创作。他以对人性深渊、罪与罚、信仰与自由的热烈思辨及复调式对话著称，被视作存在主义文学的先声。代表作有《穷人》《地下室手记》《罪与罚》《白痴》《群魔》《卡拉马佐夫兄弟》，中篇《白夜》亦温婉动人。",
+  "chapters": 16,
+  "words": 293169,
+  "first_chapter": "/dostoevsky/1.htm",
+  "last_chapter": "/dostoevsky/16.htm",
+  "cover_from": "#5b4b6b",
+  "cover_to": "#b39bc8",
+  "category_en": "story"
  },
  {
   "slug": "dracula",
@@ -420,6 +490,20 @@
   "category_en": "classic"
  },
  {
+  "slug": "goethe",
+  "name": "歌德",
+  "author": "约翰·沃尔夫冈·冯·歌德（德国）",
+  "category": "短篇小说",
+  "intro": "约翰·沃尔夫冈·冯·歌德（1749—1832），德国诗人、剧作家、小说家与思想家，魏玛古典文学的代表人物，亦涉猎自然科学与色彩学。早年以《少年维特之烦恼》轰动欧洲，此后历时数十年完成诗剧《浮士德》，并创作《伊菲革涅亚在陶里斯》《塔索》、小说《威廉·迈斯特》与《亲和力》、自传《诗与真》等。其作品贯穿着对人性、知识与实践的求索，影响波及整个世界文学。",
+  "chapters": 19,
+  "words": 149652,
+  "first_chapter": "/goethe/1.htm",
+  "last_chapter": "/goethe/19.htm",
+  "cover_from": "#2f6f5e",
+  "cover_to": "#7db9a0",
+  "category_en": "story"
+ },
+ {
   "slug": "gone-with-the-wind",
   "name": "飘",
   "author": "玛格丽特·米切尔（美国）",
@@ -474,6 +558,20 @@
   "cover_from": "#8c3b3b",
   "cover_to": "#d98b73",
   "category_en": "adventure"
+ },
+ {
+  "slug": "hemingway",
+  "name": "海明威",
+  "author": "欧内斯特·海明威（美国）",
+  "category": "短篇小说",
+  "intro": "欧内斯特·海明威（1899—1961），美国作家、记者，曾亲历两次世界大战并长期旅居巴黎、西班牙与古巴。他以简洁硬朗的短句、克制的对话与“冰山理论”著称，塑造了坚忍的“硬汉”形象，1954年获诺贝尔文学奖。代表作有《太阳照常升起》《永别了，武器》《丧钟为谁而鸣》《老人与海》，短篇《乞力马扎罗的雪》《白象似的群山》亦广为传诵，对现代英语文风影响深远。",
+  "chapters": 81,
+  "words": 599592,
+  "first_chapter": "/hemingway/1.htm",
+  "last_chapter": "/hemingway/81.htm",
+  "cover_from": "#5c6b73",
+  "cover_to": "#9bb0b8",
+  "category_en": "story"
  },
  {
   "slug": "howards-end",
@@ -544,6 +642,20 @@
   "cover_from": "#5b4b6b",
   "cover_to": "#b39bc8",
   "category_en": "historical"
+ },
+ {
+  "slug": "kafka",
+  "name": "卡夫卡",
+  "author": "弗朗茨·卡夫卡（奥地利）",
+  "category": "短篇小说",
+  "intro": "弗朗茨·卡夫卡（1883—1924），出生于奥匈帝国治下的布拉格，以德语写作，被视作现代主义文学先驱。他一生任职于工伤事故保险公司，业余写作，生前仅发表少量短篇，并嘱托好友焚毁未刊遗稿，但后者违背了遗愿。其作品以荒诞、梦魇般的官僚世界与异化感揭示现代人的困境，代表作有《变形记》《审判》《城堡》《美国》及大量短篇小说，形成独特的“卡夫卡式”风格。",
+  "chapters": 31,
+  "words": 224513,
+  "first_chapter": "/kafka/1.htm",
+  "last_chapter": "/kafka/31.htm",
+  "cover_from": "#8c3b3b",
+  "cover_to": "#d98b73",
+  "category_en": "story"
  },
  {
   "slug": "les-miserables",
@@ -630,6 +742,62 @@
   "category_en": "romance"
  },
  {
+  "slug": "marktwain",
+  "name": "马克·吐温",
+  "author": "马克·吐温（美国）",
+  "category": "短篇小说",
+  "intro": "马克·吐温（1835—1910），原名塞缪尔·兰亨·克莱门斯，美国作家、演说家，曾当过排字工、领航员与记者，笔名源自密西西比河测水术语。他以地道口语、夸张幽默与犀利讽刺描绘美国边疆与市井生活，被称为“美国文学中的林肯”。代表作有《汤姆·索亚历险记》《哈克贝利·费恩历险记》《百万英镑》《竞选州长》《败坏了赫德莱堡的人》，对美国小说与幽默传统影响深远。",
+  "chapters": 41,
+  "words": 283344,
+  "first_chapter": "/marktwain/1.htm",
+  "last_chapter": "/marktwain/41.htm",
+  "cover_from": "#3d5a80",
+  "cover_to": "#8aaed1",
+  "category_en": "story"
+ },
+ {
+  "slug": "marquez",
+  "name": "马尔克斯",
+  "author": "加夫列尔·加西亚·马尔克斯（哥伦比亚）",
+  "category": "短篇小说",
+  "intro": "加夫列尔·加西亚·马尔克斯（1927—2014），哥伦比亚作家、记者，拉美魔幻现实主义代表人物，1982年获诺贝尔文学奖。他出身于加勒比海岸小镇，早年做报人，后长期旅居欧洲与墨西哥。其作品将神话、传说与现实交织，以磅礴的叙事和循环的时间感书写拉丁美洲的历史、孤独与命运。代表作有《百年孤独》《霍乱时期的爱情》《没有人给他写信的上校》《恶时辰》《一桩事先张扬的凶杀案》。",
+  "chapters": 13,
+  "words": 234714,
+  "first_chapter": "/marquez/1.htm",
+  "last_chapter": "/marquez/13.htm",
+  "cover_from": "#3d5a80",
+  "cover_to": "#8aaed1",
+  "category_en": "story"
+ },
+ {
+  "slug": "maupassant",
+  "name": "莫泊桑",
+  "author": "居伊·德·莫泊桑（法国）",
+  "category": "短篇小说",
+  "intro": "居伊·德·莫泊桑（1850—1893），法国作家，曾参加普法战争，后师从福楼拜，受其炼字之训。一生创作三百余篇短篇与六部长篇，以白描精准、结构巧思、讽刺冷峻著称，擅写诺曼底乡野、巴黎小人物与世态人情，被誉为“世界短篇小说之王”。代表作有《羊脂球》《项链》《我的叔叔于勒》《菲菲小姐》《漂亮朋友》《一生》，晚年终因病早逝。",
+  "chapters": 65,
+  "words": 356360,
+  "first_chapter": "/maupassant/1.htm",
+  "last_chapter": "/maupassant/65.htm",
+  "cover_from": "#5c6b73",
+  "cover_to": "#9bb0b8",
+  "category_en": "story"
+ },
+ {
+  "slug": "merimee",
+  "name": "梅里美",
+  "author": "普罗斯佩·梅里美（法国）",
+  "category": "短篇小说",
+  "intro": "普罗斯佩·梅里美（1803—1870），法国作家、考古学家与历史学家，曾任职于文物古迹保护部门，学识广博，通晓多国语言。其短篇小说以异域风情、冷静克制的叙事和浓烈的传奇色彩著称，常写科西嘉、西班牙等边地人物与原始生命力。代表作有《卡门》《高龙巴》《马铁奥·法尔哥尼》《塔芒戈》，其中《卡门》经比才改编为歌剧后更是家喻户晓。",
+  "chapters": 7,
+  "words": 159493,
+  "first_chapter": "/merimee/1.htm",
+  "last_chapter": "/merimee/7.htm",
+  "cover_from": "#2f6f5e",
+  "cover_to": "#7db9a0",
+  "category_en": "story"
+ },
+ {
   "slug": "middlemarch",
   "name": "米德尔马契",
   "author": "乔治·艾略特（英国）",
@@ -700,6 +868,20 @@
   "category_en": "mystery"
  },
  {
+  "slug": "nabokov",
+  "name": "纳博科夫",
+  "author": "弗拉基米尔·纳博科夫（美国）",
+  "category": "短篇小说",
+  "intro": "弗拉基米尔·纳博科夫（1899—1977），俄裔美籍作家、鳞翅目昆虫学家，生于圣彼得堡，1919年流亡海外，1940年移居美国，后入美籍。他用俄语与英语双语创作，以精密的文体、文字游戏、叙事诡计与对记忆和流亡的迷恋著称。代表作有《洛丽塔》《普宁》《微暗的火》《阿达》，另有《俄国文学史》与《文学讲稿》，并翻译《安娜·卡列尼娜》英译本。",
+  "chapters": 68,
+  "words": 544376,
+  "first_chapter": "/nabokov/1.htm",
+  "last_chapter": "/nabokov/68.htm",
+  "cover_from": "#2f6f5e",
+  "cover_to": "#7db9a0",
+  "category_en": "story"
+ },
+ {
   "slug": "nineteen-eighty-four",
   "name": "一九八四",
   "author": "乔治·奥威尔（英国）",
@@ -756,6 +938,20 @@
   "category_en": "historical"
  },
  {
+  "slug": "oconnor",
+  "name": "奥康纳",
+  "author": "弗兰纳里·奥康纳（美国）",
+  "category": "短篇小说",
+  "intro": "弗兰纳里·奥康纳（1925—1964），美国南方作家，天主教徒，长期生活于佐治亚州，因红斑狼疮早逝。她以黑色幽默、哥特式诡谲与宗教寓言见长，擅长借粗粝的乡村人物与突如其来的暴力揭示罪与救赎，反对将南方温情化。代表作有长篇《智血》《暴力夺取》及短篇集《好人难寻》《上升的一切必将汇合》，是美国南方文学的重要代表。",
+  "chapters": 30,
+  "words": 362092,
+  "first_chapter": "/oconnor/1.htm",
+  "last_chapter": "/oconnor/30.htm",
+  "cover_from": "#5c6b73",
+  "cover_to": "#9bb0b8",
+  "category_en": "story"
+ },
+ {
   "slug": "of-human-bondage",
   "name": "人生的枷锁",
   "author": "威廉·萨默赛特·毛姆（英国）",
@@ -768,6 +964,20 @@
   "cover_from": "#8c3b3b",
   "cover_to": "#d98b73",
   "category_en": "classic"
+ },
+ {
+  "slug": "ohenry",
+  "name": "欧·亨利",
+  "author": "欧·亨利（美国）",
+  "category": "短篇小说",
+  "intro": "欧·亨利是美国杰出的小说家，他以新颖的构思、诙谐的语言、悬念突变的手法表现了二十世纪初期的美国社会，开辟了美国式短篇小说的途径。他的作品富于生活情趣，被誉为“美国生活的百科全书”。\n\n欧·亨利一生创作了将近三百个短篇和一部长篇小说。一九〇四年出版的长篇小说《白菜与皇帝》以虚构的拉丁美洲安楚里亚共和国为背景，揭露了美国冒险家推行殖民主义掠夺政策的行径。小说里的维苏威果品公司影射臭名昭著的美国联合果品公司，是享有无上特权的“国中之国”，为了压低当地的香蕉出口税，攫取超额利润，不惜发动叛乱和军事政变，撤换不俯首听命的政府。作家在这部小说里展开了几条并行的线索，试图描绘出一幅广阔的画卷，但章与章之间的内在联系不很紧密，作为几个短篇也可以单独成立，这正是作家独特的艺术手法的自然流露。除《白菜与皇帝》外，《平均海拔问题》《“醉翁之意”》《双料骗子》等一些短篇，也以拉丁美洲生活为题材，异国情调浓郁，别有风味。",
+  "chapters": 240,
+  "words": 1279868,
+  "first_chapter": "/ohenry/1.htm",
+  "last_chapter": "/ohenry/240.htm",
+  "cover_from": "#2f6f5e",
+  "cover_to": "#7db9a0",
+  "category_en": "story"
  },
  {
   "slug": "oliver-twist",
@@ -866,6 +1076,20 @@
   "cover_from": "#8c3b3b",
   "cover_to": "#d98b73",
   "category_en": "romance"
+ },
+ {
+  "slug": "pushkin",
+  "name": "普希金",
+  "author": "亚历山大·普希金（俄国）",
+  "category": "短篇小说",
+  "intro": "亚历山大·普希金（1799—1837），俄国诗人、小说家、剧作家，被尊为“俄国文学之父”与现代俄语的缔造者。他融汇古典主义、浪漫主义与现实主义，体裁广博，抒情诗、叙事诗、童话诗、小说、戏剧皆有杰作。代表作有诗体小说《叶甫盖尼·奥涅金》、历史剧《鲍里斯·戈杜诺夫》、小说《上尉的女儿》《黑桃皇后》及《别尔金小说集》，1837年因决斗身死。",
+  "chapters": 5,
+  "words": 42754,
+  "first_chapter": "/pushkin/1.htm",
+  "last_chapter": "/pushkin/5.htm",
+  "cover_from": "#5c6b73",
+  "cover_to": "#9bb0b8",
+  "category_en": "story"
  },
  {
   "slug": "rebecca",
@@ -1554,6 +1778,20 @@
   "category_en": "adventure"
  },
  {
+  "slug": "tolstoy",
+  "name": "托尔斯泰",
+  "author": "列夫·托尔斯泰（俄国）",
+  "category": "短篇小说",
+  "intro": "列夫·托尔斯泰（1828—1910），俄国文学泰斗，出身贵族，曾参加克里米亚战争，晚年转向宗教与平民生活，主张非暴力抵抗。其创作以宏阔的历史视野、深刻的心理剖析与道德追问著称，代表作有自传体三部曲《童年·少年·青年》、史诗《战争与和平》《安娜·卡列尼娜》及长篇《复活》，亦写下大量中短篇与剧本，对世界文学与思想史影响巨大。",
+  "chapters": 20,
+  "words": 516182,
+  "first_chapter": "/tolstoy/1.htm",
+  "last_chapter": "/tolstoy/20.htm",
+  "cover_from": "#3d5a80",
+  "cover_to": "#8aaed1",
+  "category_en": "story"
+ },
+ {
   "slug": "tom-jones",
   "name": "弃儿汤姆琼斯史",
   "author": "亨利·菲尔丁（英国）",
@@ -1594,6 +1832,20 @@
   "cover_from": "#5c6b73",
   "cover_to": "#9bb0b8",
   "category_en": "classic"
+ },
+ {
+  "slug": "turgenev",
+  "name": "屠格涅夫",
+  "author": "伊万·屠格涅夫（俄国）",
+  "category": "短篇小说",
+  "intro": "伊万·屠格涅夫（1818—1883），俄国现实主义作家，出身贵族，曾就读于莫斯科大学与彼得堡大学，长期旅居西欧，与法国文学界交往密切。他以细腻抒情的笔触描绘贵族知识分子与农奴制下的乡村生活，敏锐捕捉“多余人”形象。代表作有《猎人笔记》《罗亭》《贵族之家》《前夜》《父与子》《木木》《阿霞》，散文诗亦独具韵味，对俄国文学与欧洲读者影响甚广。",
+  "chapters": 7,
+  "words": 202202,
+  "first_chapter": "/turgenev/1.htm",
+  "last_chapter": "/turgenev/7.htm",
+  "cover_from": "#5b4b6b",
+  "cover_to": "#b39bc8",
+  "category_en": "story"
  },
  {
   "slug": "ulysses",
@@ -1678,5 +1930,19 @@
   "cover_from": "#5c6b73",
   "cover_to": "#9bb0b8",
   "category_en": "romance"
+ },
+ {
+  "slug": "zweig",
+  "name": "茨威格",
+  "author": "斯蒂芬·茨威格（奥地利）",
+  "category": "短篇小说",
+  "intro": "斯蒂芬·茨威格（1881—1942），奥地利作家、诗人、传记家，生于维也纳，与罗曼·罗兰、弗洛伊德等交往密切。二战期间流亡英美，1942年在巴西与妻子一同自尽。他以细腻的心理分析、华美流畅的散文体与对人物命运瞬间的捕捉见长，代表作有《一个陌生女人的来信》《象棋的故事》《看不见的收藏》《人类群星闪耀时》及传记《断头王后》《巴尔扎克传》。",
+  "chapters": 34,
+  "words": 623096,
+  "first_chapter": "/zweig/1.htm",
+  "last_chapter": "/zweig/34.htm",
+  "cover_from": "#9a5b2c",
+  "cover_to": "#dfa46a",
+  "category_en": "story"
  }
 ]
