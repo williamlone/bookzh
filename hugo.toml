@@ -1,7 +1,6 @@
 baseURL = 'https://bookzh.com/'
 locale = 'zh-CN'
 title = '经典小说网'
-enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term', 'RSS']
 
 [params]
