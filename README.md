@@ -32,7 +32,7 @@ hugo --gc --minify --cleanDestinationDir  # 生成静态站点到 public/
 | `pages/categories/<en>.md` | 分类页定义（`type: "category"`、`cat_en` 与 `url` 对应，访问地址 `/category/<en>/`；分类总览为 `/category/`） |
 | `pages/bookshelf.md`、`pages/catlist/index.md` | 书架页与分类列表页 |
 | `layouts/` | 页面模板：`index.html`、`_default/section.html`（书籍目录）、`_default/single.html`（阅读页）、`bookshelf/`、`categories/`、`category/`、`partials/` |
-| `static/css/`、`static/js/` | 样式与书架/阅读设置脚本 |
+| `static/style/`、`static/script/` | 样式与书架/阅读设置脚本 |
 
 ## 数据约定
 

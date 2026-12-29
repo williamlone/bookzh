@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ block "title" . }}{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ site.Params.siteName }}{{ end }}</title>
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "style/booktyle.css" | relURL }}">
 </head>
 <body{{ if site.Params.hideCovers }} class="no-cover"{{ end }}>
   {{ partial "header.html" . }}
@@ -13,7 +13,7 @@
   </main>
   {{ partial "footer.html" . }}
   {{ partial "settings.html" . }}
-  <script src="{{ "js/settings.js" | relURL }}" defer></script>
-  <script src="{{ "js/bookshelf.js" | relURL }}" defer></script>
+  <script src="{{ "script/settings.js" | relURL }}" defer></script>
+  <script src="{{ "script/bookshelf.js" | relURL }}" defer></script>
 </body>
 </html>
