@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ block "title" . }}{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ site.Params.siteName }}{{ end }}</title>
-  <link rel="stylesheet" href="{{ "style/booktyle.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "style/styles.css" | relURL }}">
+	<script data-ad-client="ca-pub-8464600688944785" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>  
 </head>
 <body{{ if site.Params.hideCovers }} class="no-cover"{{ end }}>
   {{ partial "header.html" . }}
