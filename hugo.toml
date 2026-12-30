@@ -1,10 +1,10 @@
 baseURL = 'https://bookzh.com/'
 locale = 'zh-CN'
-title = '经典小说网'
+title = '经典小说'
 disableKinds = ['taxonomy', 'term', 'RSS']
 
 [params]
-  siteName = '经典小说网'
+  siteName = '经典小说'
   subtitle = '品读中外经典短篇中篇长篇小说'
   description = '经典小说网，收录中外经典短篇中篇长篇小说，提供在线阅读、章节目录与分类浏览。'
   # 开关：true = 全站隐藏书籍封面（首页推荐、卡片、书籍详情页的封面都不显示）；false = 正常显示封面
