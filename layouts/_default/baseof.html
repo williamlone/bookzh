@@ -8,12 +8,14 @@
 	<script data-ad-client="ca-pub-8464600688944785" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>  
 </head>
 <body{{ if site.Params.hideCovers }} class="no-cover"{{ end }}>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
   {{ partial "header.html" . }}
   <main id="main">
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
   {{ partial "settings.html" . }}
+  <script src="{{ "script/reading-progress.js" | relURL }}" defer></script>
   <script src="{{ "script/settings.js" | relURL }}" defer></script>
   <script src="{{ "script/bookshelf.js" | relURL }}" defer></script>
   <script src="{{ "script/stat.js" | relURL }}" defer></script>

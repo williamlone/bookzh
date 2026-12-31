@@ -15,7 +15,31 @@
   {{ end }}
 {{ end }}
 
+{{ $total := len $chs }}
+{{ $start := sub $idx 7 }}
+{{ if lt $start 0 }}{{ $start = 0 }}{{ end }}
+{{ $end := add $start 15 }}
+{{ if gt $end $total }}{{ $end = $total }}{{ end }}
+
 <div class="container reader-layout">
+  <aside class="reader-sidebar" aria-label="本书目录">
+    <details class="toc" open>
+      <summary>本书目录 <span class="toc-count">{{ $total }}</span><span class="toc-arrow" aria-hidden="true">▾</span></summary>
+      {{ if gt $end $start }}
+      <ol class="toc-list">
+        {{ range $i := seq $start (sub $end 1) }}
+        {{ $c := index $chs $i }}
+        <li{{ if eq $c.num $curNum }} class="current"{{ end }}>
+          <a href="{{ $c.url | relURL }}"><span>{{ printf "%02d" (add $i 1) }}</span>{{ $c.title }}</a>
+        </li>
+        {{ end }}
+      </ol>
+      {{ end }}
+      <a class="toc-all" href="{{ printf "/%s/#catalog" $slug | relURL }}">查看完整目录 →</a>
+    </details>
+  </aside>
+  <script>if(window.matchMedia('(max-width:900px)').matches){var d=document.querySelector('.reader-sidebar .toc');if(d)d.removeAttribute('open');}</script>
+
   <article class="reader" id="reader" data-book-slug="{{ $b.slug }}" data-book-name="{{ $b.name }}" data-chapter-url="{{ .RelPermalink }}" data-chapter-title="{{ .Title }}">
     <div class="reader-topbar">
       <a class="reader-home" href="{{ printf "/%s/" $slug | relURL }}">← 返回目录</a>
